@@ -1,0 +1,5 @@
+F:/QT_shit/QT_Projects/ServerMonitor/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/ServerMonitor.dir
+F:/QT_shit/QT_Projects/ServerMonitor/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+F:/QT_shit/QT_Projects/ServerMonitor/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+F:/QT_shit/QT_Projects/ServerMonitor/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/ServerMonitor_autogen_timestamp_deps.dir
+F:/QT_shit/QT_Projects/ServerMonitor/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/ServerMonitor_autogen.dir
